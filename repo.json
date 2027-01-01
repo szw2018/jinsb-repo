@@ -157,12 +157,12 @@
     {
       "id": "com.afnas.badgehider",
       "name": "玻璃角标 · GlassBadge",
-      "version": "1.2",
-      "author": "Afnas",
-      "description": "应用角标玻璃质感美化。",
+      "version": "1.4-zh1",
+      "author": "Afnas · 燎原盛火汉化",
+      "description": "应用角标玻璃质感美化，可隐藏角标或换紫/蓝/黑色，带弹跳动画。设置已汉化。",
       "section": "Utilities",
-      "file": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/packages/com.afnas.badgehider-1.2.json",
-      "sha256": "fe557138a060fd148e1ca3b5987e4d9443561985de0937785b2f6da0c12f56ac",
+      "file": "https://szw2018.github.io/jinsb-repo/packages/com.afnas.badgehider-1.4-zh1.json",
+      "sha256": "8056d9ce86af915992e47611ae62a0de42a8e4e5d13dd46ad1357d9ff1bb8aea",
       "icon": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/icons/com.afnas.badgehider.png"
     }
   ]
