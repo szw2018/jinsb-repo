@@ -159,16 +159,16 @@
   {
    "id": "com.nightvibes33.cranelite",
    "name": "应用多开容器 · CraneLite",
-   "version": "1.0.14-zh1",
-   "author": "NightVibes33 · 燎原盛火汉化",
-   "description": "长按图标切换容器，同一 App 多个账号数据互换。\n【更新日志 1.0.14】上版 1.0.13；适配 jinsb 2.6.0 常驻引擎，不再全局 hook SpringBoard 控件与滚动视图，更稳。",
+   "version": "1.0.15-zh1",
+   "author": "ZYN (NightVibes33) · 燎原盛火汉化",
+   "description": "长按图标切换容器，同一 App 多个账号数据互换。\n【更新日志 1.0.15】作者说明：这一版只加了版权声明（插件说明、设置页脚注、脚本头都有），并把脚本压缩打包；功能和设置项跟 1.0.14 完全一致，没有新增或改动。汉化版内部文字已按新包重新汉化。",
    "section": "实用工具",
    "icon": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/icons/com.nightvibes33.cranelite-1.0.13.png",
    "iconData": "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",
-   "file": "https://szw2018.github.io/jinsb-repo/packages/com.nightvibes33.cranelite-1.0.14-zh1.json",
-   "size": 72484,
-   "sha256": "d02375cceb605c5fcf7ab6f5329f3bb600aa0ea88d8bfe252386aa0f663fd395",
-   "changelog": "【更新日志 1.0.14】上版 1.0.13；适配 jinsb 2.6.0 常驻引擎，不再全局 hook SpringBoard 控件与滚动视图，更稳。"
+   "file": "https://szw2018.github.io/jinsb-repo/packages/com.nightvibes33.cranelite-1.0.15-zh1.json",
+   "size": 39895,
+   "sha256": "3f13034fb3e834f1945346ec4c86a29919e4a37009d2eb3f67c081dde7a796a3",
+   "changelog": "【更新日志 1.0.15】作者说明：这一版只加了版权声明（插件说明、设置页脚注、脚本头都有），并把脚本压缩打包；功能和设置项跟 1.0.14 完全一致，没有新增或改动。汉化版内部文字已按新包重新汉化。"
   },
   {
    "id": "com.afnas.badgehider",
